@@ -46,3 +46,7 @@ Abra um Pull Request.
 ✍ Autora
 
 Aline Barbosa Pereira
+https://www.linkedin.com/in/aline-barbosa-pereira-076338374?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
+https://github.com/aliweb-art/nome-do-repositorio.git
+https://github.com/aliweb-art
+
